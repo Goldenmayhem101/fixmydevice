@@ -1,0 +1,37 @@
+{
+ "perFeed": 10,
+ "max": 70,
+ "maxDays": 21,
+ "feeds": [
+  {
+   "source": "Samsung Newsroom",
+   "topic": "Samsung",
+   "url": "https://news.samsung.com/global/feed"
+  },
+  {
+   "source": "Apple Newsroom",
+   "topic": "Apple",
+   "url": "https://www.apple.com/newsroom/rss-feed.rss"
+  },
+  {
+   "source": "Windows Blog",
+   "topic": "Windows",
+   "url": "https://blogs.windows.com/feed/"
+  },
+  {
+   "source": "Google",
+   "topic": "Android",
+   "url": "https://blog.google/products/android/rss/"
+  },
+  {
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "url": "https://9to5mac.com/feed/"
+  },
+  {
+   "source": "9to5Google",
+   "topic": "Android",
+   "url": "https://9to5google.com/feed/"
+  }
+ ]
+}

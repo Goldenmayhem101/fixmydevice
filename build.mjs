@@ -1,5 +1,6 @@
 // FixMyDevice static site generator. Run: node build.mjs
 import { makeSite, esc } from './lib.mjs';
+import { liveSection, livePage } from './live.mjs';
 import { guides, CATS, REVIEWED } from './data/guides.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,8 +11,8 @@ const cfg = {
   root, origin: ORIGIN, name: 'FixMyDevice', key: 'fd', themeColor: '#0a7ea4', icon: 'wrench', fonts: 'family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800',
   logoHtml: 'FixMy<em>Device</em>', searchPlaceholder: 'Search problems, e.g. not charging',
   tagline: 'Step-by-step device fixes, checked against official manufacturer guidance.',
-  disclaimer: 'FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.',
-  nav: [{ href: '/guides/', label: 'All guides' }, { href: '/finder/', label: 'Problem Finder' }, { href: '/favorites/', label: 'Saved' }],
+  disclaimer: 'FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service. Headlines on the Device news page are pulled automatically from other publishers\' feeds and are not checked by FixMyDevice.',
+  nav: [{ href: '/latest/', label: 'Device news' }, { href: '/guides/', label: 'All guides' }, { href: '/finder/', label: 'Problem Finder' }, { href: '/favorites/', label: 'Saved' }],
   analytics: process.env.ANALYTICS || '',
 };
 const site = makeSite(cfg);
@@ -46,6 +47,7 @@ site.out('index.html', site.shell({
 <div class="fres" id="f-res" aria-live="polite"></div><noscript><p><a href="/guides/">Browse all guides</a></p></noscript></div></div></section>
 <section class="block"><div class="wrap"><div class="sh"><div><h2>Browse by category</h2><p>Pick what is giving you trouble.</p></div></div><div class="cats">${catList.map(c => `<a class="cat" style="--h:${LOOK[c][1]}" href="/guides/?c=${c}"><span class="ic">${ico(c)}</span><b>${CATS[c].name}</b><small>${CATS[c].blurb}</small><small><strong>${guides.filter(g => g.cat === c).length} guides</strong></small></a>`).join('')}</div></div></section>
 <section class="block"><div class="wrap"><div class="sh"><div><h2>Most-needed fixes</h2></div><a href="/guides/">All ${guides.length} guides <i class="icon-arrow-right" aria-hidden="true"></i></a></div><div class="grid">${['samsung-not-charging', 'iphone-wont-charge', 'windows-pc-running-slowly', 'windows-wifi-not-connecting', 'samsung-tv-wont-turn-on', 'iphone-storage-full'].map(s => card(guides.find(g => g.slug === s), gi(guides.find(g => g.slug === s)))).join('')}</div></div></section>
+${liveSection("Device news and updates", "Updated automatically. Links open the original site.")}
 <section class="block hidden"><div class="wrap"><div class="sh"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></div></section>
 <section class="block"><div class="wrap why"><div><i class="icon-badge-check" aria-hidden="true"></i><b>Checked sources</b><p>Each guide is written from one official support page and dated.</p></div><div><i class="icon-alert-triangle" aria-hidden="true"></i><b>Honest warnings</b><p>If a step risks your data or needs a technician, the guide says so.</p></div><div><i class="icon-lock" aria-hidden="true"></i><b>No account</b><p>Saved guides stay in your own browser.</p></div></div></section>`, scripts: ['/assets/js/app.js'],
 }));
@@ -104,5 +106,6 @@ simple('/about/', 'About FixMyDevice', 'How FixMyDevice guides are written and s
 simple('/privacy/', 'Privacy', 'FixMyDevice privacy information.', `<h1>Privacy</h1><p>FixMyDevice does not ask you to create an account. Saved guides, recently viewed guides and your theme choice are stored in your own browser (local storage) and are not sent to our servers. The Device Problem Finder runs entirely in your browser.</p><p>The site may use privacy-friendly, cookieless analytics to count visits. If advertising is added in future, this page will be updated first.</p>`);
 site.out('404.html', site.shell({ url: '/404.html', noindex: true, title: 'Page not found | FixMyDevice', desc: 'Page not found.', body: `<div class="wrap" style="padding:60px 18px;text-align:center"><h1>We couldn't find that page</h1><p><a class="btn" href="/guides/">Browse all guides</a></p></div>` }));
 
+livePage(site, cfg.name, "Device news and updates", "Announcements and update news from device makers and tech sites, pulled in automatically. Each link opens the original publisher.");
 site.finish();
 console.log(`FixMyDevice: ${guides.length} guides, ${site.pages.length} indexable pages`);
