@@ -29,7 +29,7 @@
   // ---- guides list
   var gl = document.getElementById('guide-list');
   if (gl) {
-    var cards = [].slice.call(gl.children), st = { c: new URLSearchParams(location.search).get('c') || '', q: '' }, qi = document.getElementById('gq'), cnt = document.getElementById('gcount');
+    var cards = [].slice.call(gl.children), st = { c: new URLSearchParams(location.search).get('c') || '', q: new URLSearchParams(location.search).get('q') || '' }, qi = document.getElementById('gq'), cnt = document.getElementById('gcount');
     function apply() {
       var n = 0, w = st.q.toLowerCase().split(/\s+/).filter(Boolean);
       cards.forEach(function (el) { var ok = (!st.c || el.dataset.cat === st.c) && w.every(function (x) { return el.dataset.text.indexOf(x) >= 0; }); el.classList.toggle('hidden', !ok); if (ok) n++; });
@@ -38,7 +38,7 @@
     }
     [].forEach.call(document.querySelectorAll('#cchips .chip'), function (c) { c.onclick = function () { st.c = c.dataset.c; apply(); }; });
     qi.oninput = function () { st.q = qi.value; apply(); };
-    apply();
+    qi.value = st.q; apply();
   }
 
   // ---- guide page: remember ticked steps for this session only
