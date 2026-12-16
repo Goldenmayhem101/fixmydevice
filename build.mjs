@@ -1,5 +1,6 @@
 // FixMyDevice static site generator. Run: node build.mjs
 import { makeSite, esc } from './lib.mjs';
+import { photo, sized, img, banner, creditsPage } from './photos.mjs';
 import { liveSection, livePage } from './live.mjs';
 import { guides, CATS, REVIEWED } from './data/guides.mjs';
 import path from 'node:path';
@@ -17,14 +18,15 @@ const cfg = {
 };
 const site = makeSite(cfg);
 const url = g => `/${g.cat}/${g.slug}/`;
+const pic = g => photo('c-' + g.cat, guides.filter(x => x.cat === g.cat).indexOf(g));
 const catList = Object.keys(CATS);
 const LOOK = { android: ['smartphone', '#0f9d6e'], iphone: ['apple', '#64748b'], windows: ['laptop', '#1d63ed'], wifi: ['wifi', '#0a7ea4'], battery: ['battery', '#c26a06'], bluetooth: ['bluetooth', '#4f46e5'], 'smart-tv': ['tv', '#9333ea'], 'app-errors': ['alert-triangle', '#d03a3a'] };
 const ico = c => `<i class="icon-${LOOK[c][0]}" aria-hidden="true"></i>`;
 
-const index = guides.map(g => ({ slug: g.slug, title: g.title, cat: CATS[g.cat].name, url: url(g), desc: g.summary, tile: LOOK[g.cat][0], hue: LOOK[g.cat][1], meta: `<span>${esc(g.maker)}</span><span>${esc(g.device)}</span>`, text: [g.maker, g.device, g.problem, g.causes.join(' ')].join(' ') }));
+const index = guides.map(g => ({ slug: g.slug, title: g.title, cat: CATS[g.cat].name, url: url(g), desc: g.summary, img: pic(g) ? sized(pic(g), 500) : '', tile: LOOK[g.cat][0], hue: LOOK[g.cat][1], meta: `<span>${esc(g.maker)}</span><span>${esc(g.device)}</span>`, text: [g.maker, g.device, g.problem, g.causes.join(' ')].join(' ') }));
 site.out('assets/js/data.js', `window.SITE_INDEX=${JSON.stringify(index)};window.FD_GUIDES=${JSON.stringify(guides.map(g => ({ slug: g.slug, cat: g.cat, maker: g.maker, device: g.device, problem: g.problem, title: g.title, url: url(g) })))};window.FD_CATS=${JSON.stringify(CATS)};`);
 
-const card = (g, i) => `<article class="card" data-cat="${g.cat}" data-text="${esc((g.title + ' ' + index[i].text).toLowerCase())}"><button class="favbtn" data-slug="${g.slug}" aria-pressed="false"></button><div class="tile" style="--h:${LOOK[g.cat][1]}" aria-hidden="true">${ico(g.cat)}</div><a class="cl" href="${url(g)}"><span class="badge">${CATS[g.cat].name}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta">${index[i].meta}</div></a></article>`;
+const card = (g, i) => `<article class="card" data-cat="${g.cat}" data-text="${esc((g.title + ' ' + index[i].text).toLowerCase())}"><button class="favbtn" data-slug="${g.slug}" aria-pressed="false"></button><div class="tile" style="--h:${LOOK[g.cat][1]}" aria-hidden="true">${ico(g.cat)}${img(pic(g))}</div><a class="cl" href="${url(g)}"><span class="badge">${CATS[g.cat].name}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta">${index[i].meta}</div></a></article>`;
 const gi = g => guides.indexOf(g);
 
 // ---- home
@@ -37,16 +39,12 @@ site.out('index.html', site.shell({
 <div class="searchbox has-btn"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="What's wrong? Try &quot;not charging&quot;" aria-label="Search guides" autocomplete="off"><div class="qres"></div><button type="button" class="btn sbtn" data-go="/guides/" aria-label="Find fix"><i class="icon-arrow-right" aria-hidden="true"></i><span>Find fix</span></button></div>
 <div class="try"><span>Try:</span><a href="/android/samsung-not-charging/">Phone won't charge</a><a href="/windows/windows-pc-running-slowly/">Slow PC</a><a href="/guides/?c=wifi">Wi-Fi</a><a href="/guides/?c=smart-tv">Smart TV</a></div>
 <div class="trust"><span><i class="icon-link" aria-hidden="true"></i>Sources linked</span><span><i class="icon-zap" aria-hidden="true"></i>Fast on any phone</span><span><i class="icon-shield-check" aria-hidden="true"></i>Data warnings included</span></div></div>
-<div class="vis" aria-hidden="true">
-<div class="fc fc1"><h4><span class="ic" style="--h:#0f9d6e"><i class="icon-smartphone"></i></span>Phone not charging</h4><div class="row"><i class="icon-check"></i>Try another cable</div><div class="row"><i class="icon-check"></i>Clear the charging port</div><div class="row"><i class="icon-check"></i>Restart and update</div><div class="meter"><i style="width:66%"></i></div><div class="mini"><span>Step by step</span><span>Tick as you go</span></div></div>
-<div class="fc fc2"><h4><span class="ic"><i class="icon-wifi"></i></span>Wi-Fi check</h4><div class="row"><i class="icon-check"></i>Restart the router</div><div class="row"><i class="icon-check"></i>Forget, then rejoin</div></div>
-<div class="fc fc3"><h4><span class="ic" style="--h:#c26a06"><i class="icon-badge-check"></i></span>Official source</h4><div class="mini"><span>A Samsung, Apple, Microsoft or Google page is linked on every guide</span></div></div>
-</div></div></section>
-<section class="block" style="padding-bottom:6px"><div class="wrap"><nav class="rounds" aria-label="Device types">${catList.map(c => `<a class="round" style="--h:${LOOK[c][1]}" href="/guides/?c=${c}"><span class="ic">${ico(c)}</span>${CATS[c].name}</a>`).join('')}</nav></div></section>
+<div class="vis collage">${['samsung-not-charging', 'windows-pc-running-slowly', 'samsung-tv-wont-turn-on'].map(s => guides.find(g => g.slug === s)).map(g => `<a href="${url(g)}">${img(pic(g), 960, true)}<span>${esc(g.title)}</span></a>`).join('')}</div></div></section>
+<section class="block" style="padding-bottom:6px"><div class="wrap"><nav class="rounds" aria-label="Device types">${catList.map(c => `<a class="round" style="--h:${LOOK[c][1]}" href="/guides/?c=${c}"><span class="ic">${ico(c)}${img(photo('c-' + c), 330, true)}</span>${CATS[c].name}</a>`).join('')}</nav></div></section>
 <section class="block"><div class="wrap"><div class="finder" id="finder"><h2><i class="icon-search" aria-hidden="true"></i> Device Problem Finder</h2>
 <div class="fgrid"><div><label for="f-cat">Category</label><select id="f-cat"></select></div><div><label for="f-maker">Manufacturer</label><select id="f-maker"></select></div><div><label for="f-model">Model (optional)</label><input id="f-model" type="text" placeholder="e.g. Galaxy S23, iPhone 13" autocomplete="off"></div><div><label for="f-prob">Problem</label><select id="f-prob"></select></div></div>
 <div class="fres" id="f-res" aria-live="polite"></div><noscript><p><a href="/guides/">Browse all guides</a></p></noscript></div></div></section>
-<section class="block"><div class="wrap"><div class="sh"><div><h2>Start with these</h2></div></div><div class="lede">${(g => `<a class="feature" style="--h:${LOOK[g.cat][1]}" href="${url(g)}">${ico(g.cat)}<span class="kick">${esc(CATS[g.cat].name)}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta"><span>${g.steps.length} steps</span><span>Official source linked</span></div></a>`)(guides.find(g => g.slug === 'samsung-phone-slow'))}<ol class="list">${['iphone-storage-full', 'windows-update-stuck', 'windows-no-sound', 'samsung-wifi-not-connecting', 'android-app-crashing'].map(s => guides.find(g => g.slug === s)).map(g => `<li><a href="${url(g)}"><span><b>${esc(g.title)}</b><small>${CATS[g.cat].name}</small></span></a></li>`).join('')}</ol></div></div></section>
+<section class="block"><div class="wrap"><div class="sh"><div><h2>Start with these</h2></div></div><div class="lede">${(g => `<a class="feature${pic(g) ? ' has-ph' : ''}" style="--h:${LOOK[g.cat][1]}" href="${url(g)}">${img(pic(g), 960)}${ico(g.cat)}<span class="kick">${esc(CATS[g.cat].name)}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta"><span>${g.steps.length} steps</span><span>Official source linked</span></div></a>`)(guides.find(g => g.slug === 'samsung-phone-slow'))}<ol class="list">${['iphone-storage-full', 'windows-update-stuck', 'windows-no-sound', 'samsung-wifi-not-connecting', 'android-app-crashing'].map(s => guides.find(g => g.slug === s)).map(g => `<li><a href="${url(g)}"><span class="thumb">${img(pic(g), 250)}</span><span><b>${esc(g.title)}</b><small>${CATS[g.cat].name}</small></span></a></li>`).join('')}</ol></div></div></section>
 <section class="block"><div class="wrap"><div class="sh"><div><h2>More common fixes</h2></div><a href="/guides/">All ${guides.length} guides <i class="icon-arrow-right" aria-hidden="true"></i></a></div><div class="grid">${['samsung-not-charging', 'iphone-wont-charge', 'windows-pc-running-slowly', 'windows-wifi-not-connecting', 'samsung-tv-wont-turn-on', 'iphone-storage-full'].map(s => card(guides.find(g => g.slug === s), gi(guides.find(g => g.slug === s)))).join('')}</div></div></section>
 ${liveSection("Device news and updates", "Updated automatically. Links open the original site.")}
 <section class="block hidden"><div class="wrap"><div class="sh"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></div></section>
@@ -83,7 +81,7 @@ for (const g of guides) {
 <div class="gtitle"><span class="badge">${esc(g.maker)} &middot; ${esc(g.device)}</span><h1>${esc(g.title)}</h1><p class="lead">${esc(g.summary)}</p>
 <p class="reviewed">Based on official guidance &middot; checked ${REVIEWED}</p>
 <div class="tools noprint"><button class="btn alt favbtn" style="position:static;width:auto;height:auto;padding:10px 16px;border-radius:12px" data-slug="${g.slug}" aria-pressed="false"></button><button class="btn alt" id="printbtn" type="button">Print</button></div></div>
-<div class="cols side"><div>
+${banner(pic(g), 'Illustrative photo. ')}<div class="cols side"><div>
 <div class="panel"><h2>Likely causes</h2><ul class="tick">${g.causes.map(c => `<li>${esc(c)}</li>`).join('')}</ul></div>
 <div class="panel"><h2>Steps</h2><ol class="steps">${g.steps.map(s => `<li>${esc(s)}<label class="donebox noprint"><input type="checkbox"> Done</label></li>`).join('')}</ol></div>
 <div class="note expect"><strong>What you should see</strong><br>${esc(g.expect)}</div>
@@ -108,5 +106,6 @@ simple('/privacy/', 'Privacy', 'FixMyDevice privacy information.', `<h1>Privacy<
 site.out('404.html', site.shell({ url: '/404.html', noindex: true, title: 'Page not found | FixMyDevice', desc: 'Page not found.', body: `<div class="wrap" style="padding:60px 18px;text-align:center"><h1>We couldn't find that page</h1><p><a class="btn" href="/guides/">Browse all guides</a></p></div>` }));
 
 livePage(site, cfg.name, "Device news and updates", "Announcements and update news from device makers and tech sites, pulled in automatically. Each link opens the original publisher.");
+creditsPage(site, cfg.name);
 site.finish();
 console.log(`FixMyDevice: ${guides.length} guides, ${site.pages.length} indexable pages`);
