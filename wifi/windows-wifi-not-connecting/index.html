@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windows Wi-Fi not connecting or no internet: step-by-step fix | FixMyDevice</title>
+<meta name="description" content="Microsoft’s fixes for Wi-Fi connection problems on Windows.">
+<link rel="canonical" href="https://fixmydevice.mannohydra.workers.dev/wifi/windows-wifi-not-connecting/">
+
+<meta property="og:title" content="Windows Wi-Fi not connecting or no internet: step-by-step fix | FixMyDevice"><meta property="og:description" content="Microsoft’s fixes for Wi-Fi connection problems on Windows."><meta property="og:type" content="article"><meta property="og:url" content="https://fixmydevice.mannohydra.workers.dev/wifi/windows-wifi-not-connecting/"><meta property="og:site_name" content="FixMyDevice">
+<meta name="theme-color" content="#0a7ea4">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('fd:theme')||'null');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="stylesheet" href="/assets/css/theme.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Windows Wi-Fi not connecting or no internet","description":"Microsoft’s fixes for Wi-Fi connection problems on Windows.","step":[{"@type":"HowToStep","position":1,"text":"Check the Network icon on the taskbar. Make sure Wi-Fi is on and the network says Connected."},{"@type":"HowToStep","position":2,"text":"Forget the network under Wi-Fi, Manage known networks, then reconnect and enter the password."},{"@type":"HowToStep","position":3,"text":"Open Command Prompt as Administrator and run: netsh winsock reset. Then run ipconfig /release, ipconfig /renew and ipconfig /flushdns, and restart."},{"@type":"HowToStep","position":4,"text":"If you are connected but have no internet, turn off any manual proxy under Network and Internet, Proxy, and check that your IP address does not start with 169.254 (that signals a failed address assignment)."},{"@type":"HowToStep","position":5,"text":"If the connection keeps dropping, set the adapter’s Power Saving Mode to Maximum Performance in advanced power settings, and change your router’s wireless channel to reduce interference."},{"@type":"HowToStep","position":6,"text":"If the Wi-Fi option is missing, check for a hardware Wi-Fi switch, enable the adapter in Device Manager, or restart the WLAN AutoConfig service in services.msc."},{"@type":"HowToStep","position":7,"text":"If the adapter is not detected, install the driver from your PC maker’s website. Run the Network Adapter troubleshooter if you like."}],"citation":"https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="/" aria-label="FixMyDevice home"><b aria-hidden="true">🔧</b>FixMy<em>Device</em></a>
+<div class="searchbox"><input type="search" placeholder="Search problems, e.g. not charging" aria-label="Search FixMyDevice" autocomplete="off"><div class="qres" role="listbox"></div></div>
+<nav class="main" aria-label="Main"><a href="/guides/">All guides</a><a href="/finder/">Problem Finder</a><a href="/favorites/">Saved</a></nav>
+<button class="iconbtn" id="themebtn" type="button" aria-label="Switch theme"></button>
+</div></header>
+<main id="main">
+<div class="wrap" id="guide-page" data-slug="windows-wifi-not-connecting"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/?c=wifi">Wi-Fi</a></div>
+<div class="gtitle"><span class="badge">Microsoft &middot; Windows PC</span><h1>Windows Wi-Fi not connecting or no internet</h1><p class="lead">Microsoft’s fixes for Wi-Fi connection problems on Windows.</p>
+<p class="reviewed">Based on official guidance &middot; checked 16 Dec 2026</p>
+<div class="tools noprint"><button class="btn alt favbtn" style="position:static;width:auto;height:auto;padding:10px 16px;border-radius:12px" data-slug="windows-wifi-not-connecting" aria-pressed="false"></button><button class="btn alt" id="printbtn" type="button">Print</button></div></div>
+<div class="cols side"><div>
+<div class="panel"><h2>Likely causes</h2><ul class="tick"><li>A saved network that has changed</li><li>IP or DNS problems</li><li>Proxy settings</li><li>Adapter power saving</li><li>A missing driver</li></ul></div>
+<div class="panel"><h2>Steps</h2><ol class="steps"><li>Check the Network icon on the taskbar. Make sure Wi-Fi is on and the network says Connected.<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>Forget the network under Wi-Fi, Manage known networks, then reconnect and enter the password.<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>Open Command Prompt as Administrator and run: netsh winsock reset. Then run ipconfig /release, ipconfig /renew and ipconfig /flushdns, and restart.<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>If you are connected but have no internet, turn off any manual proxy under Network and Internet, Proxy, and check that your IP address does not start with 169.254 (that signals a failed address assignment).<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>If the connection keeps dropping, set the adapter’s Power Saving Mode to Maximum Performance in advanced power settings, and change your router’s wireless channel to reduce interference.<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>If the Wi-Fi option is missing, check for a hardware Wi-Fi switch, enable the adapter in Device Manager, or restart the WLAN AutoConfig service in services.msc.<label class="donebox noprint"><input type="checkbox"> Done</label></li><li>If the adapter is not detected, install the driver from your PC maker’s website. Run the Network Adapter troubleshooter if you like.<label class="donebox noprint"><input type="checkbox"> Done</label></li></ol></div>
+<div class="note expect"><strong>What you should see</strong><br>Windows connects and websites load.</div>
+<div class="panel"><h2>Other things to try</h2><ul class="tick"><li>Restart the modem and router and try again.</li></ul></div>
+</div><aside>
+<div class="note warn"><strong>Warnings</strong><ul class="tick"><li>Run command prompt commands exactly as shown, as Administrator.</li></ul></div>
+<div class="panel"><h3>When to get a professional</h3><p>If no adapter appears in Device Manager, the Wi-Fi hardware may need repair.</p></div>
+<div class="panel srcbox"><h3>Source</h3><p><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows" rel="noopener" target="_blank">Microsoft: Fix Wi-Fi connection issues in Windows</a></p><p>Steps are summarised from this official page. Menu names vary by model and software version, so check the source if yours differ.</p></div>
+<div class="panel noprint"><h3>Related guides</h3><p><a href="/wifi/samsung-wifi-not-connecting/">Samsung Galaxy phone won’t connect to Wi-Fi</a></p><p><a href="/wifi/iphone-wifi-not-connecting/">iPhone can’t connect to Wi-Fi</a></p><p><a href="/wifi/router-wifi-checklist/">Wi-Fi problems on every device: router and modem checklist</a></p></div></aside></div></div>
+</main>
+<footer class="foot"><div class="wrap">
+<p><strong>FixMyDevice</strong> &mdash; Step-by-step device fixes, checked against official manufacturer guidance.</p>
+<p>FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.</p>
+<p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/sitemap.xml">Sitemap</a></p>
+<p>&copy; 2026 FixMyDevice</p>
+</div></footer>
+<script>window.SITE={key:'fd',prefix:'',slug:"windows-wifi-not-connecting"};</script>
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/core.js"></script>
+<script src="/assets/js/app.js"></script>
+
+</body>
+</html>
