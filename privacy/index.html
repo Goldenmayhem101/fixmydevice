@@ -10,25 +10,30 @@
 <meta property="og:title" content="Privacy | FixMyDevice"><meta property="og:description" content="FixMyDevice privacy information."><meta property="og:type" content="website"><meta property="og:url" content="https://fixmydevice.mannohydra.workers.dev/privacy/"><meta property="og:site_name" content="FixMyDevice">
 <meta name="theme-color" content="#0a7ea4">
 <script>(function(){try{var t=JSON.parse(localStorage.getItem('fd:theme')||'null');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/vendor/lucide.css">
 <link rel="stylesheet" href="/assets/css/theme.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/site.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="logo" href="/" aria-label="FixMyDevice home"><b aria-hidden="true">🔧</b>FixMy<em>Device</em></a>
-<div class="searchbox"><input type="search" placeholder="Search problems, e.g. not charging" aria-label="Search FixMyDevice" autocomplete="off"><div class="qres" role="listbox"></div></div>
+<a class="logo" href="/" aria-label="FixMyDevice home"><b aria-hidden="true"><i class="icon-wrench"></i></b><span>FixMy<em>Device</em></span></a>
 <nav class="main" aria-label="Main"><a href="/guides/">All guides</a><a href="/finder/">Problem Finder</a><a href="/favorites/">Saved</a></nav>
+<div class="searchbox"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="Search" aria-label="Search FixMyDevice" autocomplete="off"><div class="qres" role="listbox"></div></div>
 <button class="iconbtn" id="themebtn" type="button" aria-label="Switch theme"></button>
-</div></header>
+<button class="iconbtn" id="menubtn" type="button" aria-label="Open menu" aria-expanded="false"><i class="icon-menu" aria-hidden="true"></i></button>
+</div><nav class="drawer" id="drawer" aria-label="Menu"><a href="/guides/">All guides</a><a href="/finder/">Problem Finder</a><a href="/favorites/">Saved</a></nav></header>
 <main id="main">
 <div class="wrap" style="max-width:760px;padding-top:30px"><h1>Privacy</h1><p>FixMyDevice does not ask you to create an account. Saved guides, recently viewed guides and your theme choice are stored in your own browser (local storage) and are not sent to our servers. The Device Problem Finder runs entirely in your browser.</p><p>The site may use privacy-friendly, cookieless analytics to count visits. If advertising is added in future, this page will be updated first.</p></div>
 </main>
 <footer class="foot"><div class="wrap">
-<p><strong>FixMyDevice</strong> &mdash; Step-by-step device fixes, checked against official manufacturer guidance.</p>
-<p>FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.</p>
-<p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/sitemap.xml">Sitemap</a></p>
-<p>&copy; 2026 FixMyDevice</p>
+<div class="fg">
+<div><a class="logo" href="/"><b aria-hidden="true"><i class="icon-wrench"></i></b><span>FixMy<em>Device</em></span></a><p style="max-width:36ch;margin:0">Step-by-step device fixes, checked against official manufacturer guidance.</p></div>
+<div><h5>Explore</h5><ul><li><a href="/guides/">All guides</a></li><li><a href="/finder/">Problem Finder</a></li><li><a href="/favorites/">Saved</a></li></ul></div>
+<div><h5>Site</h5><ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<div class="legal"><p>FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.</p><span>&copy; 2026 FixMyDevice</span></div>
 </div></footer>
 <script>window.SITE={key:'fd',prefix:'',slug:null};</script>
 <script src="/assets/js/data.js"></script>

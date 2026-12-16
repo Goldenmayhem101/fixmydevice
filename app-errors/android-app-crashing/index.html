@@ -10,17 +10,20 @@
 <meta property="og:title" content="Android app keeps crashing or won’t open: step-by-step fix | FixMyDevice"><meta property="og:description" content="Google’s steps for an installed Android app that crashes or does not work."><meta property="og:type" content="article"><meta property="og:url" content="https://fixmydevice.mannohydra.workers.dev/app-errors/android-app-crashing/"><meta property="og:site_name" content="FixMyDevice">
 <meta name="theme-color" content="#0a7ea4">
 <script>(function(){try{var t=JSON.parse(localStorage.getItem('fd:theme')||'null');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/vendor/lucide.css">
 <link rel="stylesheet" href="/assets/css/theme.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Android app keeps crashing or won’t open","description":"Google’s steps for an installed Android app that crashes or does not work.","step":[{"@type":"HowToStep","position":1,"text":"Restart your phone, then try the app again. Restart after each of the following steps to see whether it helped."},{"@type":"HowToStep","position":2,"text":"Update the app in the Play Store (Manage apps and device) and check for an Android system update."},{"@type":"HowToStep","position":3,"text":"Force stop the app from its page in Settings, Apps, then open it again."},{"@type":"HowToStep","position":4,"text":"Clear the app’s cache in Settings, Apps, the app, Storage. If that does not help, clear its data. Clearing data resets the app and may sign you out."},{"@type":"HowToStep","position":5,"text":"Free up storage space if the phone is nearly full."},{"@type":"HowToStep","position":6,"text":"Uninstall the app and reinstall it from the Play Store. Purchases tied to your Google account are normally kept."},{"@type":"HowToStep","position":7,"text":"If one app still fails, contact its developer. If many apps fail, contact the phone maker."}],"citation":"https://support.google.com/nexus/answer/2668665"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="logo" href="/" aria-label="FixMyDevice home"><b aria-hidden="true">🔧</b>FixMy<em>Device</em></a>
-<div class="searchbox"><input type="search" placeholder="Search problems, e.g. not charging" aria-label="Search FixMyDevice" autocomplete="off"><div class="qres" role="listbox"></div></div>
+<a class="logo" href="/" aria-label="FixMyDevice home"><b aria-hidden="true"><i class="icon-wrench"></i></b><span>FixMy<em>Device</em></span></a>
 <nav class="main" aria-label="Main"><a href="/guides/">All guides</a><a href="/finder/">Problem Finder</a><a href="/favorites/">Saved</a></nav>
+<div class="searchbox"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="Search" aria-label="Search FixMyDevice" autocomplete="off"><div class="qres" role="listbox"></div></div>
 <button class="iconbtn" id="themebtn" type="button" aria-label="Switch theme"></button>
-</div></header>
+<button class="iconbtn" id="menubtn" type="button" aria-label="Open menu" aria-expanded="false"><i class="icon-menu" aria-hidden="true"></i></button>
+</div><nav class="drawer" id="drawer" aria-label="Menu"><a href="/guides/">All guides</a><a href="/finder/">Problem Finder</a><a href="/favorites/">Saved</a></nav></header>
 <main id="main">
 <div class="wrap" id="guide-page" data-slug="android-app-crashing"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/?c=app-errors">App errors</a></div>
 <div class="gtitle"><span class="badge">Google &middot; Android phone</span><h1>Android app keeps crashing or won’t open</h1><p class="lead">Google’s steps for an installed Android app that crashes or does not work.</p>
@@ -38,10 +41,12 @@
 <div class="panel noprint"><h3>Related guides</h3><p><a href="/app-errors/iphone-app-crashing/">iPhone app keeps crashing or won’t open</a></p></div></aside></div></div>
 </main>
 <footer class="foot"><div class="wrap">
-<p><strong>FixMyDevice</strong> &mdash; Step-by-step device fixes, checked against official manufacturer guidance.</p>
-<p>FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.</p>
-<p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/sitemap.xml">Sitemap</a></p>
-<p>&copy; 2026 FixMyDevice</p>
+<div class="fg">
+<div><a class="logo" href="/"><b aria-hidden="true"><i class="icon-wrench"></i></b><span>FixMy<em>Device</em></span></a><p style="max-width:36ch;margin:0">Step-by-step device fixes, checked against official manufacturer guidance.</p></div>
+<div><h5>Explore</h5><ul><li><a href="/guides/">All guides</a></li><li><a href="/finder/">Problem Finder</a></li><li><a href="/favorites/">Saved</a></li></ul></div>
+<div><h5>Site</h5><ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<div class="legal"><p>FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.</p><span>&copy; 2026 FixMyDevice</span></div>
 </div></footer>
 <script>window.SITE={key:'fd',prefix:'',slug:"android-app-crashing"};</script>
 <script src="/assets/js/data.js"></script>

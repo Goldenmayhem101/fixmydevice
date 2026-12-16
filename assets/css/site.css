@@ -1,15 +1,11 @@
-.hero h1{max-width:760px}
-.finder{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:18px;max-width:880px;box-shadow:0 8px 28px rgba(10,126,164,.10)}
-.finder h2{font-size:1.15rem;margin-bottom:12px}
+.finder{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--lift)}
+.finder h2{font-size:1.2rem;margin-bottom:14px}.finder h2 i{color:var(--accent)}
 .fgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .fgrid label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}.fgrid select,.fgrid input{width:100%}
 .fres{margin-top:16px;display:grid;gap:10px}
 .fres a{display:block;background:var(--soft);padding:12px 14px;border-radius:12px;text-decoration:none;color:var(--text);font-weight:600}
 .fres a small{display:block;color:var(--muted);font-weight:400}
 .fres a:hover{outline:2px solid var(--accent)}
-.cats{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
-.cat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-decoration:none;color:var(--text);display:block}
-.cat:hover{border-color:var(--accent)}.cat span{font-size:1.9rem}.cat b{display:block;margin:6px 0 2px}.cat small{color:var(--muted)}
 .gtitle{max-width:780px}
 .reviewed{color:var(--muted);font-size:.9rem}
 .tick li{list-style:none;padding:3px 0 3px 26px;position:relative}.tick{padding:0;margin:0}.tick li::before{content:"\2022";position:absolute;left:8px;color:var(--accent)}

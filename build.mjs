@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.dirname(fileURLToPath(import.meta.url));
 const ORIGIN = process.env.SITE_URL || 'https://fixmydevice.mannohydra.workers.dev';
 const cfg = {
-  root, origin: ORIGIN, name: 'FixMyDevice', key: 'fd', themeColor: '#0a7ea4', mark: '\u{1F527}',
+  root, origin: ORIGIN, name: 'FixMyDevice', key: 'fd', themeColor: '#0a7ea4', icon: 'wrench', fonts: 'family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800',
   logoHtml: 'FixMy<em>Device</em>', searchPlaceholder: 'Search problems, e.g. not charging',
   tagline: 'Step-by-step device fixes, checked against official manufacturer guidance.',
   disclaimer: 'FixMyDevice is independent and not affiliated with Samsung, Apple, Microsoft or Google. Menus differ by model and software version. If a step risks your data, we say so: back up first. For hardware faults, contact the manufacturer or a qualified repair service.',
@@ -17,32 +17,44 @@ const cfg = {
 const site = makeSite(cfg);
 const url = g => `/${g.cat}/${g.slug}/`;
 const catList = Object.keys(CATS);
+const LOOK = { android: ['smartphone', '#0f9d6e'], iphone: ['apple', '#64748b'], windows: ['laptop', '#1d63ed'], wifi: ['wifi', '#0a7ea4'], battery: ['battery', '#c26a06'], bluetooth: ['bluetooth', '#4f46e5'], 'smart-tv': ['tv', '#9333ea'], 'app-errors': ['alert-triangle', '#d03a3a'] };
+const ico = c => `<i class="icon-${LOOK[c][0]}" aria-hidden="true"></i>`;
 
-const index = guides.map(g => ({ slug: g.slug, title: g.title, cat: CATS[g.cat].name, url: url(g), desc: g.summary, tile: CATS[g.cat].icon, meta: `<span>${esc(g.maker)}</span><span>${esc(g.device)}</span>`, text: [g.maker, g.device, g.problem, g.causes.join(' ')].join(' ') }));
+const index = guides.map(g => ({ slug: g.slug, title: g.title, cat: CATS[g.cat].name, url: url(g), desc: g.summary, tile: LOOK[g.cat][0], hue: LOOK[g.cat][1], meta: `<span>${esc(g.maker)}</span><span>${esc(g.device)}</span>`, text: [g.maker, g.device, g.problem, g.causes.join(' ')].join(' ') }));
 site.out('assets/js/data.js', `window.SITE_INDEX=${JSON.stringify(index)};window.FD_GUIDES=${JSON.stringify(guides.map(g => ({ slug: g.slug, cat: g.cat, maker: g.maker, device: g.device, problem: g.problem, title: g.title, url: url(g) })))};window.FD_CATS=${JSON.stringify(CATS)};`);
 
-const card = (g, i) => `<article class="card" data-cat="${g.cat}" data-text="${esc((g.title + ' ' + index[i].text).toLowerCase())}"><button class="favbtn" data-slug="${g.slug}" aria-pressed="false"></button><div class="tile" aria-hidden="true">${CATS[g.cat].icon}</div><a class="cl" href="${url(g)}"><span class="badge">${CATS[g.cat].name}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta">${index[i].meta}</div></a></article>`;
+const card = (g, i) => `<article class="card" data-cat="${g.cat}" data-text="${esc((g.title + ' ' + index[i].text).toLowerCase())}"><button class="favbtn" data-slug="${g.slug}" aria-pressed="false"></button><div class="tile" style="--h:${LOOK[g.cat][1]}" aria-hidden="true">${ico(g.cat)}</div><a class="cl" href="${url(g)}"><span class="badge">${CATS[g.cat].name}</span><h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p><div class="meta">${index[i].meta}</div></a></article>`;
 const gi = g => guides.indexOf(g);
 
 // ---- home
 const makers = [...new Set(guides.map(g => g.maker))].filter(m => !m.startsWith('Routers'));
 site.out('index.html', site.shell({
   url: '/', title: 'FixMyDevice: phone, PC and TV fixes from official manufacturer guidance', desc: `${guides.length} step-by-step guides for Samsung, Android, iPhone, Windows, Wi-Fi, battery, Bluetooth, Smart TV and app problems, each based on official support pages.`,
-  body: `<section class="hero"><div class="wrap"><h1>Fix your phone, PC or TV, <em>step by step</em></h1><p class="lead">${guides.length} guides for common problems. Every guide is based on the manufacturer's own support page and links to it, so you can check the source.</p>
-<div class="searchbox"><input type="search" placeholder="Try &quot;not charging&quot;, &quot;slow&quot; or &quot;Wi-Fi&quot;" aria-label="Search guides" autocomplete="off"><div class="qres"></div></div>
-<div class="finder" id="finder"><h2>Device Problem Finder</h2>
+  body: `<section class="hero"><div class="wrap hgrid"><div>
+<div class="pill"><i class="icon-badge-check" aria-hidden="true"></i>${guides.length} guides from official support pages</div>
+<h1>Fix your phone, PC or TV, <em>step by step</em></h1><p class="lead">Plain-language fixes for common problems. Every guide links to the manufacturer page it came from, so you can check it yourself.</p>
+<div class="searchbox"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="What's wrong? Try &quot;not charging&quot;" aria-label="Search guides" autocomplete="off"><div class="qres"></div></div>
+<div class="try"><span>Try:</span><a href="/android/samsung-not-charging/">Phone won't charge</a><a href="/windows/windows-pc-running-slowly/">Slow PC</a><a href="/guides/?c=wifi">Wi-Fi</a><a href="/guides/?c=smart-tv">Smart TV</a></div>
+<div class="trust"><span><i class="icon-link" aria-hidden="true"></i>Sources linked</span><span><i class="icon-zap" aria-hidden="true"></i>Fast on any phone</span><span><i class="icon-shield-check" aria-hidden="true"></i>Data warnings included</span></div></div>
+<div class="vis" aria-hidden="true">
+<div class="fc fc1"><h4><span class="ic" style="--h:#0f9d6e"><i class="icon-smartphone"></i></span>Phone not charging</h4><div class="row"><i class="icon-check"></i>Try another cable</div><div class="row"><i class="icon-check"></i>Clear the charging port</div><div class="row"><i class="icon-check"></i>Restart and update</div><div class="meter"><i style="width:66%"></i></div><div class="mini"><span>Step by step</span><span>Tick as you go</span></div></div>
+<div class="fc fc2"><h4><span class="ic"><i class="icon-wifi"></i></span>Wi-Fi check</h4><div class="row"><i class="icon-check"></i>Restart the router</div><div class="row"><i class="icon-check"></i>Forget, then rejoin</div></div>
+<div class="fc fc3"><h4><span class="ic" style="--h:#c26a06"><i class="icon-badge-check"></i></span>Official source</h4><div class="mini"><span>A Samsung, Apple, Microsoft or Google page is linked on every guide</span></div></div>
+</div></div></section>
+<section class="block" style="padding-top:6px"><div class="wrap"><div class="finder" id="finder"><h2><i class="icon-search" aria-hidden="true"></i> Device Problem Finder</h2>
 <div class="fgrid"><div><label for="f-cat">Category</label><select id="f-cat"></select></div><div><label for="f-maker">Manufacturer</label><select id="f-maker"></select></div><div><label for="f-model">Model (optional)</label><input id="f-model" type="text" placeholder="e.g. Galaxy S23, iPhone 13" autocomplete="off"></div><div><label for="f-prob">Problem</label><select id="f-prob"></select></div></div>
 <div class="fres" id="f-res" aria-live="polite"></div><noscript><p><a href="/guides/">Browse all guides</a></p></noscript></div></div></section>
-<section class="block"><div class="wrap"><h2>Browse by category</h2><div class="cats">${catList.map(c => `<a class="cat" href="/guides/?c=${c}"><span>${CATS[c].icon}</span><b>${CATS[c].name}</b><small>${guides.filter(g => g.cat === c).length} guides &middot; ${CATS[c].blurb}</small></a>`).join('')}</div></div></section>
-<section class="block"><div class="wrap"><h2>Most-needed fixes</h2><div class="grid">${['samsung-not-charging', 'iphone-wont-charge', 'windows-pc-running-slowly', 'windows-wifi-not-connecting', 'samsung-tv-wont-turn-on', 'iphone-storage-full'].map(s => card(guides.find(g => g.slug === s), gi(guides.find(g => g.slug === s)))).join('')}</div></div></section>
-<section class="block hidden"><div class="wrap"><h2>Recently viewed</h2><div class="grid" id="recent"></div></div></section>`, scripts: ['/assets/js/app.js'],
+<section class="block"><div class="wrap"><div class="sh"><div><h2>Browse by category</h2><p>Pick what is giving you trouble.</p></div></div><div class="cats">${catList.map(c => `<a class="cat" style="--h:${LOOK[c][1]}" href="/guides/?c=${c}"><span class="ic">${ico(c)}</span><b>${CATS[c].name}</b><small>${CATS[c].blurb}</small><small><strong>${guides.filter(g => g.cat === c).length} guides</strong></small></a>`).join('')}</div></div></section>
+<section class="block"><div class="wrap"><div class="sh"><div><h2>Most-needed fixes</h2></div><a href="/guides/">All ${guides.length} guides <i class="icon-arrow-right" aria-hidden="true"></i></a></div><div class="grid">${['samsung-not-charging', 'iphone-wont-charge', 'windows-pc-running-slowly', 'windows-wifi-not-connecting', 'samsung-tv-wont-turn-on', 'iphone-storage-full'].map(s => card(guides.find(g => g.slug === s), gi(guides.find(g => g.slug === s)))).join('')}</div></div></section>
+<section class="block hidden"><div class="wrap"><div class="sh"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></div></section>
+<section class="block"><div class="wrap why"><div><i class="icon-badge-check" aria-hidden="true"></i><b>Checked sources</b><p>Each guide is written from one official support page and dated.</p></div><div><i class="icon-alert-triangle" aria-hidden="true"></i><b>Honest warnings</b><p>If a step risks your data or needs a technician, the guide says so.</p></div><div><i class="icon-lock" aria-hidden="true"></i><b>No account</b><p>Saved guides stay in your own browser.</p></div></div></section>`, scripts: ['/assets/js/app.js'],
 }));
 
 // ---- guides list
 site.out('guides/index.html', site.shell({
   url: '/guides/', title: `All ${guides.length} guides | FixMyDevice`, desc: 'Browse every FixMyDevice guide by category: Samsung and Android, iPhone, Windows, Wi-Fi, battery, Bluetooth, Smart TV and app errors.',
   body: `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / Guides</div><h1>All guides</h1>
-<div class="chips" id="cchips"><button class="chip" data-c="">All</button>${catList.map(c => `<button class="chip" data-c="${c}">${CATS[c].icon} ${CATS[c].name}</button>`).join('')}</div>
+<div class="chips" id="cchips"><button class="chip" data-c="">All</button>${catList.map(c => `<button class="chip" data-c="${c}">${ico(c)}${CATS[c].name}</button>`).join('')}</div>
 <div class="tools"><input type="search" id="gq" placeholder="Filter guides" aria-label="Filter guides"><strong id="gcount"></strong></div>
 <div class="grid" id="guide-list">${guides.map(card).join('')}</div><div id="gnone" class="empty hidden">No guides match.</div></div>`, scripts: ['/assets/js/app.js'],
 }));
