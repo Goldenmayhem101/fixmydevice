@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-16T22:42:47.946Z",
+ "updated": "2026-12-17T06:18:18.177Z",
  "items": [
+  {
+   "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+   "source": "Samsung Newsroom",
+   "topic": "Samsung",
+   "date": "2026-12-17T08:00:00.000Z"
+  },
+  {
+   "title": "Gemini agent is widely rolling out in 4 countries for free",
+   "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-17T03:34:28.000Z"
+  },
+  {
+   "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+   "link": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-17T00:09:01.000Z"
+  },
+  {
+   "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+   "link": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-16T23:33:23.000Z"
+  },
+  {
+   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+   "link": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-16T22:58:59.000Z"
+  },
+  {
+   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+   "link": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-16T22:57:19.000Z"
+  },
   {
    "title": "Announcing Experimental build for 16 December 2026",
    "link": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
@@ -448,48 +490,6 @@
    "source": "Samsung Newsroom",
    "topic": "Samsung",
    "date": "2026-12-11T08:00:00.000Z"
-  },
-  {
-   "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-   "link": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
-   "source": "Samsung Newsroom",
-   "topic": "Samsung",
-   "date": "2026-12-10T23:00:00.000Z"
-  },
-  {
-   "title": "Making the web a better place to discover and install apps",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-10T17:31:13.000Z"
-  },
-  {
-   "title": "Windows PC gaming in 2026: More playing, less waiting",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-09T16:00:39.000Z"
-  },
-  {
-   "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-   "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-   "source": "Samsung Newsroom",
-   "topic": "Samsung",
-   "date": "2026-12-09T10:00:00.000Z"
-  },
-  {
-   "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-   "source": "Apple Newsroom",
-   "topic": "Apple",
-   "date": "2026-12-08T14:59:21.694Z"
-  },
-  {
-   "title": "Post-quantum certificate changes coming to Microsoft Edge",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-05T00:00:16.000Z"
   }
  ]
 }
