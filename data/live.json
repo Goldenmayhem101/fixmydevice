@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:51:59.339Z",
+ "updated": "2026-12-18T09:55:24.155Z",
  "items": [
   {
    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
@@ -14,6 +14,13 @@
    "source": "Samsung Newsroom",
    "topic": "Samsung",
    "date": "2026-12-18T08:00:00.000Z"
+  },
+  {
+   "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+   "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T02:58:07.000Z"
   },
   {
    "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
@@ -483,13 +490,6 @@
    "source": "Apple Newsroom",
    "topic": "Apple",
    "date": "2026-12-16T13:59:05.309Z"
-  },
-  {
-   "title": "US teens will soon be limited to two hours a day on Instagram",
-   "link": "https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T13:58:38.000Z"
   }
  ]
 }
