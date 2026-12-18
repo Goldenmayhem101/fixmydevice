@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-18T17:47:44.789Z",
+ "updated": "2026-12-18T22:15:39.454Z",
  "items": [
+  {
+   "title": "Pixelated 129: Gemini, now for your face",
+   "link": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T21:45:31.000Z"
+  },
+  {
+   "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+   "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T21:34:12.000Z"
+  },
+  {
+   "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
+   "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T20:42:33.000Z"
+  },
+  {
+   "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
+   "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T20:30:50.000Z"
+  },
+  {
+   "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
+   "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T20:12:40.000Z"
+  },
+  {
+   "title": "These last-minute Galaxy Watch deals are up to 42% off",
+   "link": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T19:59:57.000Z"
+  },
+  {
+   "title": "Apple TV has five hit shows named TV’s best of the year",
+   "link": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T19:58:53.000Z"
+  },
+  {
+   "title": "Channels cord-cutting app adds iPhone Duo support, much more",
+   "link": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T19:45:46.000Z"
+  },
+  {
+   "title": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug",
+   "link": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T19:36:00.000Z"
+  },
+  {
+   "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
+   "link": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T19:24:24.000Z"
+  },
+  {
+   "title": "Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more",
+   "link": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T18:37:08.000Z"
+  },
+  {
+   "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+   "link": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T18:23:30.000Z"
+  },
+  {
+   "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
+   "link": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T18:07:32.000Z"
+  },
   {
    "title": "The Sideload 054: The open-source future of reading",
    "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
@@ -81,9 +172,9 @@
   {
    "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
    "link": "https://9to5google.com/2026/12/18/gemini-helium/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-18T16:10:54.000Z"
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T16:00:00.000Z"
   },
   {
    "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
@@ -399,97 +490,6 @@
    "source": "9to5Mac",
    "topic": "Apple",
    "date": "2026-12-16T23:33:23.000Z"
-  },
-  {
-   "title": "Gemini agent is widely rolling out in 4 countries for free",
-   "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T23:23:50.000Z"
-  },
-  {
-   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-   "link": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T22:58:59.000Z"
-  },
-  {
-   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
-   "link": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T22:57:19.000Z"
-  },
-  {
-   "title": "Announcing Experimental build for 16 December 2026",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-16T22:05:24.000Z"
-  },
-  {
-   "title": "This Apple Podcasts feature is useful even if you use another podcast app",
-   "link": "https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T22:02:57.000Z"
-  },
-  {
-   "title": "Android 17 QPR3 Beta 6 rolling out for Pixel",
-   "link": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T21:13:29.000Z"
-  },
-  {
-   "title": "iOS 27.3 has three new features I’ve used almost every day",
-   "link": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T20:47:30.000Z"
-  },
-  {
-   "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
-   "link": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T20:43:51.000Z"
-  },
-  {
-   "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
-   "link": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T20:41:20.000Z"
-  },
-  {
-   "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
-   "link": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T20:40:00.000Z"
-  },
-  {
-   "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
-   "link": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T20:25:47.000Z"
-  },
-  {
-   "title": "X Money expands to free accounts in the US with Apple Pay support",
-   "link": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T20:19:34.000Z"
-  },
-  {
-   "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
-   "link": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T20:12:00.000Z"
   }
  ]
 }
