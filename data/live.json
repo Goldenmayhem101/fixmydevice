@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-18T09:55:24.155Z",
+ "updated": "2026-12-18T17:47:44.789Z",
  "items": [
+  {
+   "title": "The Sideload 054: The open-source future of reading",
+   "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T17:32:32.000Z"
+  },
+  {
+   "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+   "link": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T17:27:12.000Z"
+  },
+  {
+   "title": "Apple TV changes release schedule next week for three big finales",
+   "link": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T17:23:47.000Z"
+  },
+  {
+   "title": "Moving to post-quantum cryptography with Windows",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+   "source": "Windows Blog",
+   "topic": "Windows",
+   "date": "2026-12-18T17:15:49.000Z"
+  },
+  {
+   "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
+   "link": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T17:05:00.000Z"
+  },
+  {
+   "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
+   "link": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T17:00:00.000Z"
+  },
+  {
+   "title": "Deals: Pixel Watch 5 up to $200 off, Android tabs from $130, Best Buy Last-Minute Doorbuster sale, more",
+   "link": "https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T16:52:35.000Z"
+  },
+  {
+   "title": "Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 2)",
+   "link": "https://9to5mac.com/2026/12/18/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-2/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T16:44:40.000Z"
+  },
+  {
+   "title": "HomeView is a fantastic HomePod replacement, except for one thing",
+   "link": "https://9to5mac.com/2026/12/18/homeview-is-a-fantastic-homepod-replacement-except-for-one-thing/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T16:35:43.000Z"
+  },
+  {
+   "title": "Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more",
+   "link": "https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T16:31:54.000Z"
+  },
+  {
+   "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+   "link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T16:15:00.000Z"
+  },
+  {
+   "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+   "link": "https://9to5google.com/2026/12/18/gemini-helium/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T16:10:54.000Z"
+  },
+  {
+   "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+   "link": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T15:37:47.000Z"
+  },
+  {
+   "title": "iOS 27.3 adds new features in six iPhone apps, details here",
+   "link": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T15:13:28.000Z"
+  },
+  {
+   "title": "Motorola Signature 27 is a fantastic flagship, but I fear for its future without carriers",
+   "link": "https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T15:05:00.000Z"
+  },
+  {
+   "title": "Two of Apple Home’s smartest features are coming to a $130 thermostat",
+   "link": "https://9to5mac.com/2026/12/18/eve-thermostat-apple-home-adaptive-temperature/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-18T15:04:30.000Z"
+  },
+  {
+   "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
+   "link": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T15:00:32.000Z"
+  },
+  {
+   "title": "Pixel 11a may have just been leaked by an Australian electronics store",
+   "link": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-18T12:49:19.000Z"
+  },
   {
    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
    "link": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
@@ -364,132 +490,6 @@
    "source": "9to5Google",
    "topic": "Android",
    "date": "2026-12-16T20:12:00.000Z"
-  },
-  {
-   "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
-   "link": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T19:52:50.000Z"
-  },
-  {
-   "title": "Brazil signs new digital services tax into law, targeting App Store revenue",
-   "link": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T19:51:15.000Z"
-  },
-  {
-   "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-   "link": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T19:49:56.000Z"
-  },
-  {
-   "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
-   "link": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T19:46:11.000Z"
-  },
-  {
-   "title": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
-   "link": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T19:30:00.000Z"
-  },
-  {
-   "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
-   "link": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T19:16:22.000Z"
-  },
-  {
-   "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
-   "link": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T19:05:33.000Z"
-  },
-  {
-   "title": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
-   "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T18:57:37.000Z"
-  },
-  {
-   "title": "Apple Vision Pro now nearly impossible to buy without long wait",
-   "link": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T18:37:47.000Z"
-  },
-  {
-   "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
-   "link": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T18:15:00.000Z"
-  },
-  {
-   "title": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
-   "link": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-16T18:06:43.000Z"
-  },
-  {
-   "title": "Edge makes the most of your memory with improved sleeping tabs",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-16T17:05:51.000Z"
-  },
-  {
-   "title": "Announcing the Microsoft Store Awards 2026 winners",
-   "link": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-16T17:00:50.000Z"
-  },
-  {
-   "title": "Seven ‘Apple Home Collection’ products now available, including smart lock",
-   "link": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T14:25:43.000Z"
-  },
-  {
-   "title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
-   "link": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-16T14:24:59.000Z"
-  },
-  {
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "source": "Apple Newsroom",
-   "topic": "Apple",
-   "date": "2026-12-16T14:15:02.969Z"
-  },
-  {
-   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
-   "link": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
-   "source": "Samsung Newsroom",
-   "topic": "Samsung",
-   "date": "2026-12-16T14:00:00.000Z"
-  },
-  {
-   "title": "Apple Home Collection available starting today",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-   "source": "Apple Newsroom",
-   "topic": "Apple",
-   "date": "2026-12-16T13:59:05.309Z"
   }
  ]
 }
