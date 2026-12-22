@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-22T02:46:55.818Z",
+ "updated": "2026-12-22T10:35:56.575Z",
  "items": [
+  {
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "source": "Samsung Newsroom",
+   "topic": "Samsung",
+   "date": "2026-12-22T17:00:00.000Z"
+  },
+  {
+   "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+   "link": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+   "source": "Samsung Newsroom",
+   "topic": "Samsung",
+   "date": "2026-12-22T11:00:00.000Z"
+  },
+  {
+   "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+   "link": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
+   "source": "Samsung Newsroom",
+   "topic": "Samsung",
+   "date": "2026-12-22T10:48:29.000Z"
+  },
   {
    "title": "[Editorial] Trust: The Foundation of a True AI Companion",
    "link": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
@@ -14,6 +35,13 @@
    "source": "Samsung Newsroom",
    "topic": "Samsung",
    "date": "2026-12-22T08:00:00.000Z"
+  },
+  {
+   "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+   "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-22T07:45:00.000Z"
   },
   {
    "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
@@ -462,34 +490,6 @@
    "source": "9to5Google",
    "topic": "Android",
    "date": "2026-12-18T17:32:32.000Z"
-  },
-  {
-   "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
-   "link": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-18T17:27:12.000Z"
-  },
-  {
-   "title": "Apple TV changes release schedule next week for three big finales",
-   "link": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-18T17:23:47.000Z"
-  },
-  {
-   "title": "Moving to post-quantum cryptography with Windows",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
-   "source": "Windows Blog",
-   "topic": "Windows",
-   "date": "2026-12-18T17:15:49.000Z"
-  },
-  {
-   "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
-   "link": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-18T17:05:00.000Z"
   }
  ]
 }
