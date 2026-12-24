@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-24T01:38:17.697Z",
+ "updated": "2026-12-24T19:02:58.339Z",
  "items": [
+  {
+   "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+   "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-24T18:08:37.000Z"
+  },
+  {
+   "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+   "link": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-24T17:40:00.000Z"
+  },
+  {
+   "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
+   "link": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-24T15:45:00.000Z"
+  },
+  {
+   "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
+   "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-24T13:22:14.000Z"
+  },
+  {
+   "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+   "link": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-24T12:53:40.000Z"
+  },
+  {
+   "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+   "link": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-24T12:32:38.000Z"
+  },
   {
    "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
    "link": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
@@ -74,9 +116,9 @@
   {
    "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
    "link": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-23T18:09:26.000Z"
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-23T18:08:15.000Z"
   },
   {
    "title": "Apple Home has two new products launching next year, here’s what’s coming",
@@ -448,48 +490,6 @@
    "source": "Samsung Newsroom",
    "topic": "Samsung",
    "date": "2026-12-22T08:00:00.000Z"
-  },
-  {
-   "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
-   "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-22T07:45:00.000Z"
-  },
-  {
-   "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-   "link": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-21T23:45:00.000Z"
-  },
-  {
-   "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-   "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-21T23:27:55.000Z"
-  },
-  {
-   "title": "This hidden Safari setting is a must for anyone who uses profiles",
-   "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-21T22:08:13.000Z"
-  },
-  {
-   "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
-   "link": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-21T21:22:23.000Z"
-  },
-  {
-   "title": "Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more",
-   "link": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-21T21:15:31.000Z"
   }
  ]
 }
