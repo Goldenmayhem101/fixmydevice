@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T13:46:41.520Z",
+ "updated": "2026-12-27T19:54:50.537Z",
  "items": [
+  {
+   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+   "link": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-27T18:35:44.000Z"
+  },
+  {
+   "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+   "link": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2026-12-27T15:30:32.000Z"
+  },
+  {
+   "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+   "link": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
+   "source": "9to5Google",
+   "topic": "Android",
+   "date": "2026-12-27T14:00:00.000Z"
+  },
   {
    "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
    "link": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
@@ -469,27 +490,6 @@
    "source": "9to5Mac",
    "topic": "Apple",
    "date": "2026-12-22T21:43:27.000Z"
-  },
-  {
-   "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
-   "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-22T21:39:27.000Z"
-  },
-  {
-   "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-   "link": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-22T21:21:35.000Z"
-  },
-  {
-   "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
-   "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-   "source": "9to5Mac",
-   "topic": "Apple",
-   "date": "2026-12-22T20:27:02.000Z"
   }
  ]
 }
