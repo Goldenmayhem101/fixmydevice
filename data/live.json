@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T23:55:29.505Z",
+ "updated": "2027-01-02T06:53:37.265Z",
  "items": [
+  {
+   "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+   "link": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+   "source": "9to5Mac",
+   "topic": "Apple",
+   "date": "2027-01-02T04:32:46.000Z"
+  },
   {
    "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
    "link": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
@@ -483,13 +490,6 @@
    "source": "9to5Google",
    "topic": "Android",
    "date": "2026-12-29T16:16:07.000Z"
-  },
-  {
-   "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-   "link": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
-   "source": "9to5Google",
-   "topic": "Android",
-   "date": "2026-12-29T15:57:12.000Z"
   }
  ]
 }
